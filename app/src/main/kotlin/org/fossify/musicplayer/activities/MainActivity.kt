@@ -297,6 +297,7 @@ class MainActivity : SimpleMusicActivity() {
             TAB_ARTISTS -> org.fossify.commons.R.drawable.ic_person_vector
             TAB_ALBUMS -> R.drawable.ic_album_vector
             TAB_GENRES -> R.drawable.ic_genre_vector
+            TAB_TIDAL -> R.drawable.ic_music_note_vector
             else -> R.drawable.ic_music_note_vector
         }
 
@@ -310,6 +311,7 @@ class MainActivity : SimpleMusicActivity() {
             TAB_ARTISTS -> R.string.artists
             TAB_ALBUMS -> R.string.albums
             TAB_GENRES -> R.string.genres
+            TAB_TIDAL -> R.string.tidal
             else -> R.string.tracks
         }
 

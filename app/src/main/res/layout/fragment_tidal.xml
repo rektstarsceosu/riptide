@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<org.fossify.musicplayer.fragments.TidalFragment xmlns:android="http://schemas.android.com/apk/res/android"
+                                                 android:id="@+id/tidal_fragment_holder"
+                                                 android:layout_width="match_parent"
+                                                 android:layout_height="wrap_content">
+
+    <org.fossify.commons.views.MyTextView
+        android:id="@+id/tidal_placeholder"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="@dimen/activity_margin"
+        android:text="@string/tidal" />
+
+    </org.fossify.musicplayer.fragments.TidalFragment>

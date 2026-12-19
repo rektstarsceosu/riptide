@@ -81,6 +81,7 @@ const val TAB_ALBUMS = 8
 const val TAB_TRACKS = 16
 const val TAB_GENRES = 32
 const val ACTIVITY_PLAYLIST_FOLDER = 64
+const val TAB_TIDAL = 128
 
 const val FLAG_MANUAL_CACHE = 1
 const val FLAG_IS_CURRENT = 2
@@ -94,7 +95,8 @@ val tabsList: ArrayList<Int>
         TAB_ARTISTS,
         TAB_ALBUMS,
         TAB_TRACKS,
-        TAB_GENRES
+        TAB_GENRES,
+        TAB_TIDAL
     )
 
 // use custom sorting constants, there are too many app specific ones
